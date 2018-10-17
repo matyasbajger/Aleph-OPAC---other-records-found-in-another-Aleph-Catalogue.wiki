@@ -22,3 +22,12 @@ To web/opac template `short-tail` add an empty element, where results - info and
 `<div id="otherAleph-el" ></div>
 
 Somewhere after, add javascript search the remote Aleph and constructing info to html page. See code page: [short-tail](https://github.com/matyasbajger/Aleph-OPAC---other-records-found-in-another-Aleph-Catalogue/blob/master/short-tail) that includes comments for initial set up too.
+
+### 2. Nothing found pages for simple search
+`find-b-list*` and `find-b-permute-*` templates (the first for one word queries, another for more words)
+
+Add following line storing Aleph placeholder to Javascript variable to "head" templates  `find-b-list-head` and `find-b-permute-head`. Line/code can be added at any place in these templates:
+  
+`<script type="text/javascript">var request_notfound="100";var request_ccl_code="200";</script>`
+
+Similarly like in short-tail above, add target display html element acd script to templates `find-b-list-tail` and `find-b-permute-tail`. See code .... .... coming soon
