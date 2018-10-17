@@ -11,6 +11,6 @@ Example in short results page:
 Aleph version 18-23, X-Server
 
 ## Workflow
-User's query is taken from Aleph OPAC placeholders ($xxxx) to Javascript variables. Using AJAX (asynchronyous HTTP) another - remote ALEPH is queries, if contains records relative to the query. This can be done directly from user's device by Javascript, if X-Server find function is free open on Internet. Otherwise, admin can set redirection from Javascript through home Aleph server, which must be set as accessible/allowed to remote X-server service find.
+User's query is taken from Aleph OPAC placeholders to Javascript variables. Using AJAX (asynchronyous HTTP) another - remote ALEPH is queries, if contains records relative to the query. This can be done directly from user's device by Javascript, if X-Server find function is free open on Internet. Otherwise, admin can set redirection from Javascript through home Aleph server, which must be set as accessible/allowed to remote X-server service find.
 If X-Server returns some results (non-zero), script fills the determined place (<div>) with information that some records are to be found in another catalogue together with link to this search in the remote OPAC.
 
