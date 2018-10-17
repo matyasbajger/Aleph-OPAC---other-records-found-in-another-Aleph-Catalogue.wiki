@@ -19,6 +19,6 @@ If X-Server returns some results (non-zero), script fills the determined place (
 ### 1. Short results page
 To web/opac template `short-tail` add an empty element, where results - info and link to remote OPAC will be added:
 
-`<div id="jinyAleph-el" ></div> <!--na toto misto se vlozi prolink na jiny katalog Aleph-->`
+`<div id="otherAleph-el" ></div>
 
 Somewhere after, add javascript search the remote Aleph and constructing info to html page. See code page: [short-tail](https://github.com/matyasbajger/Aleph-OPAC---other-records-found-in-another-Aleph-Catalogue/blob/master/short-tail) that includes comments for initial set up too.
